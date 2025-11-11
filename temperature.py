@@ -16,3 +16,4 @@ else:
 print("Script Name:",script_name)
 print("Temperature:",temp)
 print("State:",state)
+print("ramdom text:",)
